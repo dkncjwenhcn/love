@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<main class="container">
+
+<h1 class="title">Tengo Algo Para Ti ✨</h1>
+
+<section class="messages">
+
+<div class="box" data-id="1">Toca aquí 💫</div>
+<div class="text" id="t1">Desde que llegaste, todo es más bonito 💗</div>
+
+<div class="box" data-id="2">Descubre 💌</div>
+<div class="text" id="t2">Tu sonrisa ilumina mis días 🌙</div>
+
+<div class="box" data-id="3">Un secreto 💖</div>
+<div class="text" id="t3">Eres mi lugar favorito 💞</div>
+
+</section>
+
+<section class="riddles">
+
+<div class="riddle active" data-r="1">
+
+<p>1️⃣ ¿Cuántas letras tiene AMOR?</p>
+<input type="number" id="r1">
+<button onclick="check(1,4)">Enviar</button>
+
+</div>
+
+<div class="riddle" data-r="2">
+
+<p>2️⃣ Completa: Tú eres mi ______ ❤️</p>
+<input type="text" id="r2">
+<button onclick="check(2,'vida')">Enviar</button>
+
+</div>
+
+<div class="riddle" data-r="3">
+
+<p>3️⃣ ¿Qué siento por ti? (amor / odio)</p>
+<input type="text" id="r3">
+<button onclick="check(3,'amor')">Enviar</button>
+
+</div>
+
+<div class="riddle" data-r="4">
+
+<p>4️⃣ ¿Cuántos corazones ves aquí? ❤️❤️❤️</p>
+<input type="number" id="r4">
+<button onclick="check(4,3)">Enviar</button>
+
+</div>
+
+</section>
+
+<button id="finalBtn" onclick="showFinal()">Ver lo especial 💘</button>
+
+</main>
+
+<section class="final" id="final">
+
+<div class="heart">
+
+<div class="heart-content">
+
+<h2>¿Quieres ser mi San Valentín? 💝</h2>
+
+<div class="hearts">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>💘</span>
+<span>💗</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
